@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="ja" class="h-full"> <head><meta charset="utf-8"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v5.8.1"><title>藤慧一</title><script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script><link rel="stylesheet" href="/_astro/about.BQjJEalu.css">
+<link rel="stylesheet" href="/_astro/index.C88Akkzn.css"></head> <body> <nav x-data="{ isOpen: false, scrolled: false }" @scroll.window="scrolled = window.scrollY > 40" class="fixed top-0 left-0 w-full z-50 transition-all duration-300" :class="scrolled ? 'py-4 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-xs' : 'py-6 bg-transparent'"> <div class="container-custom flex justify-between items-center"> <a href="/" id="logo" class="flex flex-col group"> <span class="text-xl md:text-2xl font-serif tracking-[0.18em] text-gray-900 group-hover:text-neutral-600 transition-colors"> FUJI EICHI </span> <span class="text-[10px] tracking-[0.25em] text-gray-400 font-sans -mt-0.5"> 藤慧一 / イラストレーター
+</span> </a> <!-- Desktop Menu --> <div class="hidden md:flex items-center space-x-10"> <a href="/" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Home </a><a href="/collections" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Works </a><a href="/about" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> About </a><a href="/contact" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Contact </a> <div class="flex items-center space-x-5 pl-6 border-l border-gray-300"> <a href="https://www.instagram.com/fujieichi/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Instagram"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-instagram">  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>  </svg> </a><a href="mailto:fujieichi@gmail.com" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Email"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-mail">  <rect width="20" height="16" x="2" y="4" rx="2"></rect> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>  </svg> </a> </div> </div> <!-- Mobile Menu Button --> <button @click="isOpen = !isOpen" class="md:hidden text-gray-800 focus:outline-none p-2" aria-label="Toggle menu"> <svg x-show="!isOpen" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path> </svg> <svg x-show="isOpen" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path> </svg> </button> </div> <!-- Mobile Menu --> <div x-show="isOpen" x-transition.opacity class="md:hidden absolute top-full left-0 w-full bg-white/98 backdrop-blur-md border-b border-gray-200 shadow-lg"> <div class="flex flex-col py-6 px-8 space-y-5"> <a href="/" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Home </a><a href="/collections" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Works </a><a href="/about" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> About </a><a href="/contact" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Contact </a> <div class="flex items-center space-x-6 pt-4 border-t border-gray-100"> <a href="https://www.instagram.com/fujieichi/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Instagram"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-instagram">  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>  </svg> </a><a href="mailto:fujieichi@gmail.com" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Email"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-mail">  <rect width="20" height="16" x="2" y="4" rx="2"></rect> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>  </svg> </a> </div> </div> </div> </nav> <main>  <section class="relative min-h-screen items-center flex py-20 md:py-16 overflow-hidden"> <!-- ランダム背景作品レイヤー --><div class="absolute inset-0 z-0 overflow-hidden pointer-events-none select-none" aria-hidden="true"> <img id="hero-random-bg" alt="" decoding="async" class="w-full h-full object-cover object-center opacity-0 transition-opacity duration-700 scale-[1.02]"> <div class="absolute inset-0 bg-gradient-to-b from-white/75 via-white/55 to-white/85"></div> </div> <div class="relative z-10 w-full"> <div class="text-center mb-12 px-4"> <p class="text-xs md:text-sm tracking-[0.25em] text-gray-600 uppercase mb-4 font-mono"> Fuji Eichi — Illustration
+</p> <h1 class="text-3xl md:text-5xl lg:text-6xl font-normal leading-relaxed md:leading-tight mb-6 text-gray-900">
+藤慧一<br class="hidden sm:inline">fujieichi
+</h1> <p class="mt-4 text-sm md:text-base text-gray-700 max-w-xl mx-auto leading-relaxed">
+人をモチーフとした作品を中心に制作しています。<br class="hidden sm:inline"> </p> <div class="mt-10 flex flex-wrap justify-center gap-4"> <a href="/collections" class="inline-block px-7 py-3 border border-black bg-black text-white rounded-none
+                      hover:bg-neutral-800 transition-all duration-300
+                      text-xs md:text-sm tracking-widest uppercase font-medium">
+View Works / 作品一覧
+</a> <a href="/contact" class="inline-block px-7 py-3 border border-gray-500 bg-white/80 backdrop-blur-xs text-gray-900 rounded-none
+                      hover:border-black hover:bg-white transition-all duration-300
+                      text-xs md:text-sm tracking-widest uppercase font-medium">
+Contact / お問い合わせ
+</a> </div> </div> </div> <script>(function(){const heroBackgrounds = [{"src":"/_astro/00%E8%A1%A8_tokyotower.Djmin03Z_26HXWn.webp","title":"tokyotower"},{"src":"/_astro/02_%E9%95%B7%E9%87%8E.CfCqtGKP_ZzJKIN.webp","title":"長野"},{"src":"/_astro/04_100m.VucLGgWM_ZBRWp6.webp","title":"100m"},{"src":"/_astro/05%EF%BC%BFpark.CowE9ttk_Z2mrngm.webp","title":"park"},{"src":"/_astro/08_%E8%AA%AD%E6%9B%B82.CyPAHG9u_Z1HM0hN.webp","title":"読書2"},{"src":"/_astro/12%E8%A3%8F_%E3%82%B9-%E3%83%845.eh2LJOOw_ZEVGQH.webp","title":"スーツ5"},{"src":"/_astro/A3-400m%E3%83%8F%E3%83%BC%E3%83%89%E3%83%AB.DZGkF_C5_Z1q273L.webp","title":"400mハードル"},{"src":"/_astro/A3-%E3%81%B2%E3%81%A8%E4%BC%91%E3%81%BF.DvnHXVh0_ZnzVdT.webp","title":"ひと休み"},{"src":"/_astro/A3-%E3%83%81%E3%83%A5%E3%83%81%E3%83%A5.15fiS7-A_4oMAM.webp","title":"チュチュ"},{"src":"/_astro/A3-%E4%BA%8C%E6%99%82%E9%A0%83.BFsPP3Vc_Zxub7k.webp","title":"二時頃"},{"src":"/_astro/A3-%E5%90%91%E3%81%8B%E3%81%86.BPUVp3Jn_Zsu0A9.webp","title":"向かう"},{"src":"/_astro/A3-%E5%BE%85%E3%81%A1%E4%BA%BA.eR6w9HOK_1Ld7Lx.webp","title":"待ち人"},{"src":"/_astro/A3-%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4.DyDBVrcA_ppC3P.webp","title":"陸上競技場"}];
+
+	(() => {
+		const img = document.getElementById('hero-random-bg');
+		if (!img || !Array.isArray(heroBackgrounds) || heroBackgrounds.length === 0) return;
+
+		let lastIndex = -1;
+		try {
+			lastIndex = Number(sessionStorage.getItem('heroBgIndex') ?? -1);
+		} catch {
+			// sessionStorage unavailable
+		}
+
+		let idx = Math.floor(Math.random() * heroBackgrounds.length);
+		if (heroBackgrounds.length > 1 && idx === lastIndex) {
+			idx = (idx + 1 + Math.floor(Math.random() * (heroBackgrounds.length - 1))) % heroBackgrounds.length;
+		}
+
+		try {
+			sessionStorage.setItem('heroBgIndex', String(idx));
+		} catch {
+			// sessionStorage unavailable
+		}
+
+		const reveal = () => {
+			img.classList.remove('opacity-0');
+			img.classList.add('opacity-100');
+		};
+
+		img.addEventListener('load', reveal, { once: true });
+		img.src = heroBackgrounds[idx].src;
+		if (img.complete) reveal();
+	})();
+})();</script> <div id="featured-gallery-scroll" class="absolute bottom-10 left-0 right-0 z-10 flex justify-center transition-opacity duration-300"> <button onclick="scrollToContent();" class="flex flex-col items-center text-gray-600 hover:text-gray-900 transition-colors hover:cursor-pointer" aria-label="Scroll down to see featured work"> <span class="text-sm mb-2">Featured Work</span> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="24" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-chevron-down">  <path d="m6 9 6 6 6-6"></path>  </svg> </button> </div> <script>
+	const scrollToContent = () => {
+		window.scrollTo({
+			top: window.innerHeight,
+			behavior: 'smooth',
+		});
+	};
+
+	document.addEventListener('DOMContentLoaded', () => {
+		const button = document.getElementById('featured-gallery-scroll');
+
+		window.addEventListener('scroll', () => {
+			if (window.scrollY > 100) {
+				button.style.opacity = 0;
+				button.style.visibility = 'hidden';
+			} else {
+				button.style.visibility = 'visible';
+				button.style.opacity = 1;
+			}
+		});
+	});
+</script> </section> <section class="featured-section py-20"> <div class="max-w-2xl mx-auto text-center mb-16 px-4"> <p class="text-xs uppercase tracking-[0.25em] text-gray-400 mb-2 font-mono">Selected Works</p> <h2 class="text-3xl md:text-4xl font-normal mb-4">作品紹介</h2> <p class="text-sm md:text-base text-gray-500 leading-relaxed">
+これまでの制作物の中から一部を掲載しています。<br class="hidden sm:inline">
+画像をクリックすると拡大してご覧いただけます。
+</p> </div> <div class="px-2 md:px-6"> <section id="photo-grid" class="relative w-full mx-auto overflow-hidden"> <a href="/_astro/00表_tokyotower.Djmin03Z.jpg" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="tokyotower"> <img src="/_astro/00%E8%A1%A8_tokyotower.Djmin03Z_Z1cTWrN.webp" loading="eager" alt="tokyotower" width="2480" height="3508" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a><a href="/_astro/02_長野.CfCqtGKP.jpg" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="長野"> <img src="/_astro/02_%E9%95%B7%E9%87%8E.CfCqtGKP_Z2vvt5k.webp" loading="eager" alt="長野" width="2480" height="3508" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a><a href="/_astro/04_100m.VucLGgWM.png" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="100m"> <img src="/_astro/04_100m.VucLGgWM_1dbrWy.webp" loading="eager" alt="100m" width="2894" height="4093" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a><a href="/_astro/05＿park.CowE9ttk.jpg" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="park"> <img src="/_astro/05%EF%BC%BFpark.CowE9ttk_1beKtG.webp" loading="eager" alt="park" width="3508" height="2480" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a><a href="/_astro/08_読書2.CyPAHG9u.png" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="読書2"> <img src="/_astro/08_%E8%AA%AD%E6%9B%B82.CyPAHG9u_16VrGY.webp" loading="eager" alt="読書2" width="3035" height="4299" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a><a href="/_astro/A3-陸上競技場.DyDBVrcA.jpg" class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10" data-gallery="gallery1" data-type="image" data-title="陸上競技場"> <img src="/_astro/A3-%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4.DyDBVrcA_xpwoz.webp" loading="eager" alt="陸上競技場" width="1227" height="1736" decoding="async" class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"> </a> </section> <script type="module" src="/_astro/PhotoGrid.astro_astro_type_script_index_0_lang.CWRwRSN1.js"></script> </div> </section>  </main> <footer class="py-10 border-t border-gray-100 mt-auto"> <div class="container mx-auto"> <div class="flex justify-center items-center"> <div class="text-sm font-sans text-gray-500">
+© 2026 藤慧一. All rights reserved.
+</div> </div> </div> </footer> </body></html>

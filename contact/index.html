@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ja" class="h-full"> <head><meta charset="utf-8"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v5.8.1"><title>藤慧一</title><script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script><link rel="stylesheet" href="/_astro/about.BQjJEalu.css"></head> <body> <nav x-data="{ isOpen: false, scrolled: false }" @scroll.window="scrolled = window.scrollY > 40" class="fixed top-0 left-0 w-full z-50 transition-all duration-300" :class="scrolled ? 'py-4 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-xs' : 'py-6 bg-transparent'"> <div class="container-custom flex justify-between items-center"> <a href="/" id="logo" class="flex flex-col group"> <span class="text-xl md:text-2xl font-serif tracking-[0.18em] text-gray-900 group-hover:text-neutral-600 transition-colors"> FUJI EICHI </span> <span class="text-[10px] tracking-[0.25em] text-gray-400 font-sans -mt-0.5"> 藤慧一 / イラストレーター
+</span> </a> <!-- Desktop Menu --> <div class="hidden md:flex items-center space-x-10"> <a href="/" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Home </a><a href="/collections" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Works </a><a href="/about" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> About </a><a href="/contact" class="nav-link text-xs tracking-[0.2em] uppercase font-sans"> Contact </a> <div class="flex items-center space-x-5 pl-6 border-l border-gray-300"> <a href="https://www.instagram.com/fujieichi/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Instagram"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-instagram">  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>  </svg> </a><a href="mailto:fujieichi@gmail.com" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Email"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-mail">  <rect width="20" height="16" x="2" y="4" rx="2"></rect> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>  </svg> </a> </div> </div> <!-- Mobile Menu Button --> <button @click="isOpen = !isOpen" class="md:hidden text-gray-800 focus:outline-none p-2" aria-label="Toggle menu"> <svg x-show="!isOpen" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path> </svg> <svg x-show="isOpen" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path> </svg> </button> </div> <!-- Mobile Menu --> <div x-show="isOpen" x-transition.opacity class="md:hidden absolute top-full left-0 w-full bg-white/98 backdrop-blur-md border-b border-gray-200 shadow-lg"> <div class="flex flex-col py-6 px-8 space-y-5"> <a href="/" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Home </a><a href="/collections" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Works </a><a href="/about" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> About </a><a href="/contact" class="text-sm tracking-[0.2em] uppercase text-gray-800 hover:text-black py-1" @click="isOpen = false"> Contact </a> <div class="flex items-center space-x-6 pt-4 border-t border-gray-100"> <a href="https://www.instagram.com/fujieichi/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Instagram"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-instagram">  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>  </svg> </a><a href="mailto:fujieichi@gmail.com" class="text-gray-500 hover:text-gray-800 transition-colors duration-200" aria-label="Email"> <svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="20" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-mail">  <rect width="20" height="16" x="2" y="4" rx="2"></rect> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>  </svg> </a> </div> </div> </div> </nav> <main>  <section class="pt-32 pb-24"> <div class="container-custom"> <div class="max-w-2xl mx-auto text-center mb-14 px-4"> <p class="text-xs uppercase tracking-[0.25em] text-gray-400 mb-2 font-mono">Get in Touch</p> <h1 class="text-2xl md:text-4xl font-normal mb-4">Contact / お問い合わせ</h1> <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+ご連絡・お問い合わせは下記フォームよりお送りください。
+</p> </div> <div class="max-w-xl mx-auto"> <div class="bg-white border border-gray-200 p-8 md:p-10 shadow-xs"> <form id="contact-form" method="POST" action="/api/contact" class="space-y-6"> <div> <label for="name" class="block text-xs tracking-wider font-medium text-gray-700 mb-2"> <span class="uppercase font-mono mr-2">Name</span>お名前 <span class="text-red-500">*</span> </label> <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-none text-sm focus:border-black focus:outline-none transition-colors"> </div> <div> <label for="email" class="block text-xs tracking-wider font-medium text-gray-700 mb-2"> <span class="uppercase font-mono mr-2">Email</span>メールアドレス <span class="text-red-500">*</span> </label> <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-none text-sm focus:border-black focus:outline-none transition-colors"> </div> <div> <label for="subject" class="block text-xs tracking-wider font-medium text-gray-700 mb-2"> <span class="uppercase font-mono mr-2">Subject</span>表題 <span class="text-red-500">*</span> </label> <input type="text" id="subject" name="subject" required class="w-full px-4 py-3 border border-gray-300 rounded-none text-sm focus:border-black focus:outline-none transition-colors"> </div> <div> <label for="message" class="block text-xs tracking-wider font-medium text-gray-700 mb-2"> <span class="uppercase font-mono mr-2">Message</span>お問い合わせ内容 <span class="text-red-500">*</span> </label> <textarea id="message" name="message" rows="6" required class="w-full px-4 py-3 border border-gray-300 rounded-none text-sm focus:border-black focus:outline-none transition-colors"></textarea> </div> <div id="form-feedback" class="hidden text-sm p-4 border"></div> <button type="submit" id="submit-button" class="w-full py-3.5 border border-black bg-black text-white rounded-none
+								hover:bg-neutral-800 transition-all duration-300
+								text-xs md:text-sm tracking-widest uppercase font-medium cursor-pointer">
+送信する
+</button> </form> </div> <div class="mt-10 text-center text-xs text-gray-500"> <p class="uppercase tracking-widest font-mono text-gray-400 mb-2">Social</p> <ul class="flex justify-center gap-6"> <li> <a href="https://www.instagram.com/fujieichi/" target="_blank" rel="noopener noreferrer" class="hover:text-black hover:underline"> Instagram ↗
+</a> </li> </ul> </div> </div> </div> </section> <script>
+		const form = document.getElementById('contact-form');
+		const feedback = document.getElementById('form-feedback');
+		const submitBtn = document.getElementById('submit-button');
+
+		if (form) {
+			form.addEventListener('submit', async (e) => {
+				e.preventDefault();
+				submitBtn.disabled = true;
+				submitBtn.innerText = '送信中...';
+				feedback.classList.add('hidden');
+
+				const formData = new FormData(form);
+				const data = Object.fromEntries(formData.entries());
+
+				try {
+					const res = await fetch('/api/contact', {
+						method: 'POST',
+						headers: { 'Content-Type': 'application/json' },
+						body: JSON.stringify(data),
+					});
+
+					if (res.ok) {
+						form.reset();
+						feedback.className = 'text-sm p-4 border border-green-200 bg-green-50 text-green-800';
+						feedback.innerText = 'お問い合わせを受け付けました。内容を確認のうえご連絡いたします。';
+						feedback.classList.remove('hidden');
+					} else {
+						throw new Error('API error');
+					}
+				} catch {
+					feedback.className = 'text-sm p-4 border border-red-200 bg-red-50 text-red-800';
+					feedback.innerText = '送信に失敗しました。お手数ですが、fujieichi@gmail.com まで直接ご連絡ください。';
+					feedback.classList.remove('hidden');
+				} finally {
+					submitBtn.disabled = false;
+					submitBtn.innerText = '送信する';
+				}
+			});
+		}
+	</script>  </main> <footer class="py-10 border-t border-gray-100 mt-auto"> <div class="container mx-auto"> <div class="flex justify-center items-center"> <div class="text-sm font-sans text-gray-500">
+© 2026 藤慧一. All rights reserved.
+</div> </div> </div> </footer> </body></html>
