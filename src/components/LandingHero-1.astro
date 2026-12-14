@@ -1,24 +1,102 @@
 ---
+import { getImage } from 'astro:assets';
 import siteConfig from '../../site.config.mjs';
+import { getImages } from '../data/imageStore';
 
-const owner = siteConfig.owner;
+const ownerEn = siteConfig.ownerEn || 'fujieichi';
 const base = import.meta.env.BASE_URL;
+const root = base.endsWith('/') ? base.slice(0, -1) : base;
+
+const allImages = await getImages();
+const heroBackgrounds = await Promise.all(
+	allImages.map(async (image) => {
+		const optimized = await getImage({
+			src: image.src,
+			width: Math.min(image.src.width, 1920),
+			format: 'webp',
+			quality: 82,
+		});
+		return {
+			src: optimized.src,
+			title: image.title,
+		};
+	}),
+);
 ---
 
-<div class="absolute left-0 right-0 z-0">
-	<div class="text-center mb-12 relative z-10">
-		<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-			{owner} Photography
+<!-- ランダム背景作品レイヤー -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none select-none" aria-hidden="true">
+	<img
+		id="hero-random-bg"
+		alt=""
+		decoding="async"
+		class="w-full h-full object-cover object-center opacity-0 transition-opacity duration-700 scale-[1.02]"
+	/>
+	<div class="absolute inset-0 bg-gradient-to-b from-white/75 via-white/55 to-white/85"></div>
+</div>
+
+<div class="relative z-10 w-full">
+	<div class="text-center mb-12 px-4">
+		<p class="text-xs md:text-sm tracking-[0.25em] text-gray-600 uppercase mb-4 font-mono">
+			{ownerEn} — Illustration
+		</p>
+		<h1 class="text-3xl md:text-5xl lg:text-6xl font-normal leading-relaxed md:leading-tight mb-6 text-gray-900">
+			藤慧一<br class="hidden sm:inline" />fujieichi
 		</h1>
-		<p class="mt-4 text-base md:text-lg text-gray-700">A place to showcase my photography</p>
-		<a
-			href=`${base}/collections`
-			class="mt-8 inline-block px-6 py-3 border-2 border-black rounded-md
-                      hover:bg-black hover:text-white transition-all duration-300
-                      text-sm md:text-base font-medium
-                      transform hover:scale-105 active:scale-95"
-		>
-			View Gallery
-		</a>
+		<p class="mt-4 text-sm md:text-base text-gray-700 max-w-xl mx-auto leading-relaxed">
+			人をモチーフとした作品を中心に制作しています。<br class="hidden sm:inline" />
+		</p>
+		<div class="mt-10 flex flex-wrap justify-center gap-4">
+			<a
+				href=`${root}/collections`
+				class="inline-block px-7 py-3 border border-black bg-black text-white rounded-none
+                      hover:bg-neutral-800 transition-all duration-300
+                      text-xs md:text-sm tracking-widest uppercase font-medium"
+			>
+				View Works / 作品一覧
+			</a>
+			<a
+				href=`${root}/contact`
+				class="inline-block px-7 py-3 border border-gray-500 bg-white/80 backdrop-blur-xs text-gray-900 rounded-none
+                      hover:border-black hover:bg-white transition-all duration-300
+                      text-xs md:text-sm tracking-widest uppercase font-medium"
+			>
+				Contact / お問い合わせ
+			</a>
+		</div>
 	</div>
 </div>
+
+<script is:inline define:vars={{ heroBackgrounds }}>
+	(() => {
+		const img = document.getElementById('hero-random-bg');
+		if (!img || !Array.isArray(heroBackgrounds) || heroBackgrounds.length === 0) return;
+
+		let lastIndex = -1;
+		try {
+			lastIndex = Number(sessionStorage.getItem('heroBgIndex') ?? -1);
+		} catch {
+			// sessionStorage unavailable
+		}
+
+		let idx = Math.floor(Math.random() * heroBackgrounds.length);
+		if (heroBackgrounds.length > 1 && idx === lastIndex) {
+			idx = (idx + 1 + Math.floor(Math.random() * (heroBackgrounds.length - 1))) % heroBackgrounds.length;
+		}
+
+		try {
+			sessionStorage.setItem('heroBgIndex', String(idx));
+		} catch {
+			// sessionStorage unavailable
+		}
+
+		const reveal = () => {
+			img.classList.remove('opacity-0');
+			img.classList.add('opacity-100');
+		};
+
+		img.addEventListener('load', reveal, { once: true });
+		img.src = heroBackgrounds[idx].src;
+		if (img.complete) reveal();
+	})();
+</script>

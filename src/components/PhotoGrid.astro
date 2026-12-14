@@ -19,7 +19,8 @@ const { images } = Astro.props;
 				class="photo-item glightbox absolute transition-transform hover:scale-[1.02] hover:z-10"
 				data-gallery="gallery1"
 				data-type="image"
-				data-glightbox={image.description ? `title: ${image.description}` : undefined}
+				data-title={image.title || undefined}
+				data-description={image.description || undefined}
 			>
 				<Image
 					src={image.src}
@@ -27,6 +28,7 @@ const { images } = Astro.props;
 					format="webp"
 					width={image.src.width}
 					height={image.src.height}
+					loading="eager"
 					class="w-full h-full object-cover rounded-sm shadow-sm hover:shadow-lg transition-shadow"
 					alt={image.title}
 				/>

@@ -46,6 +46,8 @@ interface LayoutBox {
 	forcedAspectRatio?: boolean;
 }
 
+let lightboxInstance: ReturnType<typeof GLightbox> | null = null;
+
 export async function setupGallery() {
 	if (typeof document === 'undefined') return;
 
@@ -67,19 +69,20 @@ export async function setupGallery() {
 
 	// Get actual image dimensions after loading
 	const layout = createLayoutFor(imageElements, container);
-	console.log('Generated layout:', layout);
 
 	applyImagesStyleBasedOnLayout(imageLinks, layout);
 	applyContainerStyleBasedOnLayout(container, layout);
 
-	// Initialize GLightbox
-	GLightbox({
-		selector: '.glightbox',
-		openEffect: 'zoom',
-		closeEffect: 'fade',
-		width: 'auto',
-		height: 'auto',
-	});
+	// Initialize GLightbox once (avoid duplicate bindings on resize)
+	if (!lightboxInstance) {
+		lightboxInstance = GLightbox({
+			selector: '.glightbox',
+			openEffect: 'zoom',
+			closeEffect: 'fade',
+			width: 'auto',
+			height: 'auto',
+		});
+	}
 }
 
 function createLayoutFor(

@@ -1,90 +1,96 @@
-collections:
-  - id: nature
-    name: Nature
-  - id: travel
-    name: Travel
-  - id: street
-    name: Street
+# カテゴリ分けを使いたい場合は以下を有効化し、各作品の collections にIDを追加してください
+# collections:
+#   - id: cover
+#     name: 装画 (Book Covers)
+#   - id: interior
+#     name: 挿画 (Interior Illustrations)
+#   - id: children
+#     name: 児童書・絵本 (Children's Books)
+#   - id: personal
+#     name: 個人制作 (Personal Works)
+collections: []
 images:
-  - path: nature/nature-2.jpg
+  - path: works/00表_tokyotower.jpg
     meta:
-      title: Nature scene 2
-      description: Serene natural landscape capturing the essence of wilderness.
-      collections:
-        - nature
-    exif: {}
-  - path: nature/nature-3.jpg
-    meta:
-      title: Nature scene 3
-      description: Breathtaking natural vista showcasing environmental beauty.
-      collections:
-        - featured
-        - nature
-    exif: {}
-  - path: nature/nature-5.jpg
-    meta:
-      title: Nature scene 5
-      description: Natural landscape showing the raw beauty of the environment.
-      collections:
-        - nature
-    exif: {}
-  - path: nature/nature-7.jpg
-    meta:
-      title: Nature scene 7
-      description: Stunning natural landscape capturing environmental beauty.
-      collections:
-        - featured
-        - nature
-    exif: {}
-  - path: nature/nature-8.jpg
-    meta:
-      title: Nature scene 8
-      description: Beautiful natural vista showcasing environmental wonder.
-      collections:
-        - nature
-    exif: {}
-  - path: nature/L1002174.jpg
-    meta:
-      title: Travel scene 6
-      description: null
-      collections:
-        - featured
-        - nature
-    exif:
-      captureDate: 2025-03-27T10:35:21.000Z
-      fNumber: 8
-      focalLength: 28
-      iso: 100
-      model: LEICA Q3
-      shutterSpeed: 1250
-      lensModel: SUMMILUX 1:1.7/28 ASPH.
-  - path: nature/nature-10.jpg
-    meta:
-      title: Nature scene 10
-      description: Majestic natural landscape displaying environmental splendor.
-      collections:
-        - nature
-    exif: {}
-  - path: street/stree-1.jpg
-    meta:
-      title: Street photography 1
-      description: Urban scene capturing the essence of city life.
-      collections:
-        - featured
-        - street
-    exif: {}
-  - path: travel/travel-1.jpg
-    meta:
-      title: Travel scene 1
-      description: Journey through remarkable destinations.
-      collections:
-        - featured
-        - travel
-    exif: {}
-  - path: nature/nature-1.jpg
-    meta:
-      title: Nature 1
+      title: tokyotower
       description: ''
       collections:
-        - nature
+        - featured
+    exif: {}
+  - path: works/02_長野.jpg
+    meta:
+      title: 長野
+      description: ''
+      collections:
+        - featured
+    exif: {}
+  - path: works/04_100m.png
+    meta:
+      title: 100m
+      description: ''
+      collections:
+        - featured
+    exif: {}
+  - path: works/05＿park.jpg
+    meta:
+      title: park
+      description: ''
+      collections:
+        - featured
+    exif: {}
+  - path: works/08_読書2.png
+    meta:
+      title: 読書2
+      description: ''
+      collections:
+        - featured
+    exif: {}
+  - path: works/12裏_ス-ツ5.jpg
+    meta:
+      title: スーツ5
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-400mハードル.jpg
+    meta:
+      title: 400mハードル
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-ひと休み.jpg
+    meta:
+      title: ひと休み
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-チュチュ.jpg
+    meta:
+      title: チュチュ
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-二時頃.jpg
+    meta:
+      title: 二時頃
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-向かう.jpg
+    meta:
+      title: 向かう
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-待ち人.jpg
+    meta:
+      title: 待ち人
+      description: ''
+      collections: []
+    exif: {}
+  - path: works/A3-陸上競技場.jpg
+    meta:
+      title: 陸上競技場
+      description: ''
+      collections:
+        - featured
     exif: {}

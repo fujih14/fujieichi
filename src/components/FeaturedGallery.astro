@@ -5,10 +5,14 @@ import { featuredCollectionId, getImages } from '../data/imageStore';
 const images = await getImages({ collection: featuredCollectionId });
 ---
 
-<div class="max-w-2xl mx-auto text-center mb-16">
-	<h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Works</h2>
-	<p class="text-gray-600">A selection of my best photographs from various adventures</p>
+<div class="max-w-2xl mx-auto text-center mb-16 px-4">
+	<p class="text-xs uppercase tracking-[0.25em] text-gray-400 mb-2 font-mono">Selected Works</p>
+	<h2 class="text-3xl md:text-4xl font-normal mb-4">作品紹介</h2>
+	<p class="text-sm md:text-base text-gray-500 leading-relaxed">
+		これまでの制作物の中から一部を掲載しています。<br class="hidden sm:inline" />
+		画像をクリックすると拡大してご覧いただけます。
+	</p>
 </div>
-<div class="p-4">
+<div class="px-2 md:px-6">
 	<PhotoGrid images={images} />
 </div>

@@ -1,5 +1,5 @@
 import type { AstroInstance } from 'astro';
-import { Github, Instagram } from 'lucide-astro';
+import { Instagram, Mail } from 'lucide-astro';
 
 export interface SocialLink {
 	name: string;
@@ -8,20 +8,21 @@ export interface SocialLink {
 }
 
 export default {
-	title: 'SR',
+	title: 'FUJI EICHI',
 	favicon: 'favicon.ico',
-	owner: 'Sara Richard',
-	profileImage: 'profile.webp',
+	owner: '藤慧一',
+	ownerEn: 'Fuji Eichi',
+	role: '書籍挿画・イラストレーション',
 	socialLinks: [
 		{
-			name: 'GitHub',
-			url: 'https://github.com/rockem/astro-photography-portfolio',
-			icon: Github,
+			name: 'Instagram',
+			url: 'https://www.instagram.com/fujieichi/',
+			icon: Instagram,
 		} as SocialLink,
 		{
-			name: 'Instagram',
-			url: 'https://www.instagram.com',
-			icon: Instagram,
+			name: 'Email',
+			url: 'mailto:fujieichi@gmail.com',
+			icon: Mail,
 		} as SocialLink,
 	],
 };
