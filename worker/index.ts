@@ -95,7 +95,8 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
 	});
 
 	if (!mail.ok) {
-		console.error(JSON.stringify({ event: 'contact_send_failed', status: mail.status }));
+		const detail = await mail.text().catch(() => '');
+		console.error(JSON.stringify({ event: 'contact_send_failed', status: mail.status, detail }));
 		return json({ error: 'send_failed' }, 502);
 	}
 

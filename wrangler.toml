@@ -7,6 +7,10 @@ directory = "./dist"
 binding = "ASSETS"
 run_worker_first = ["/api/*"]
 
+[vars]
+CONTACT_TO = "fujieichi@gmail.com"
+CONTACT_FROM = "onboarding@resend.dev"
+
 [observability]
 enabled = true
 
